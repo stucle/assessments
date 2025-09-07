@@ -1,0 +1,15 @@
+{
+  "response": [
+    {
+      "base_currency": "CHF",
+      "quote_currency": "USD",
+      "close_time": "2025-08-19T23:59:59Z",
+      "average_bid": "1.23926",
+      "average_ask": "1.23956",
+      "high_bid": "1.24254",
+      "high_ask": "1.24275",
+      "low_bid": "1.23666",
+      "low_ask": "1.23687"
+    }
+  ]
+}

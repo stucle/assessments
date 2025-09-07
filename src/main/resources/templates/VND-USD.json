@@ -1,0 +1,15 @@
+{
+  "response": [
+    {
+      "base_currency": "VND",
+      "quote_currency": "USD",
+      "close_time": "2025-08-19T23:59:59Z",
+      "average_bid": "0.0000379883",
+      "average_ask": "0.0000380263",
+      "high_bid": "0.0000380387",
+      "high_ask": "0.0000380644",
+      "low_bid": "0.0000379442",
+      "low_ask": "0.0000380037"
+    }
+  ]
+}
